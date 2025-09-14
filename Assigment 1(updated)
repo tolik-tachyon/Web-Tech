@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <body>
+	<head>
+		<title> My First Practice Page</title>
+	</head>
+        <h1>Tsoy Anatoliy</h1>
+        <h2>Web Technologies Frontend</h2>
+        <p>I'm 18 and i student</p>
+		<hr>
+        <ol>
+            <li>Calestenics
+            <li>Piano
+            <li>Cooking
+        </ol>
+        <ul>
+            <li>Animevost
+            <li>Fandom websites
+            <li>Weather website
+        </ul>
+        <hr>
+        <a href="https://youtu.be/xvFZjo5PgG0?si=cQ_BSXf-ovXC_tU2">Click on me</a>
+		<p>
+        <a href="https://lms.astanait.edu.kz">Click on me 2</a>
+        <hr>
+        <button>clickable</button>
+		<p>
+		<img src="./watch.jpeg" alt = "watch">
+		<hr>
+		<table border = "1">
+		<tr>
+			<td>subject</td>
+			<td>day</td>
+			<td>time</td>
+		</tr>
+		
+		<tr>
+			<td>Web technologies</td>
+			<td>11 september</td>
+			<td>15:00-15:50</td>
+			</tr>
+		</table>
+		<hr>
+		<p>&#128517; &#128511; &#128561;
+		<hr>
+	<form>
+		<label for = "text">Name:</label><br>
+		<input type = "text" id="Full_name" name="Full_name"><br>
+		<label for = "text">Email:</label><br>
+		<input type = "email" id="email" name="email">
+		<label for = "text">Your Favorite color</label><br>
+		<input type = "color" id="color" name="color"><br>
+		<input type = "submit" value = "submit">
+	</form>
+    </body>
+</html>
